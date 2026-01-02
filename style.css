@@ -1,0 +1,308 @@
+
+body{
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to right,#00a0c8,#fab400);
+    min-height: 100vh; /* full viewport height */
+    margin: 0;
+
+}
+main {
+  flex: 1; 
+}
+
+
+header{
+    background-color: #555;
+}
+.l1{
+    position: relative;
+    color:#00a0c8;
+    font-size: 30px;
+    text-decoration: none;
+    transition: 100ms linear ;
+}
+.l1:hover
+{
+    font-size: 40px;
+}
+
+.l1::before
+{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color:#00a0c8;
+    height: 2px;
+    transform: scaleX(0);
+    transition: 70ms ease-in-out;
+}
+.l1:hover::before
+{
+    transform: scaleX(1);
+}
+
+
+.l2
+{
+    position: relative;
+    color: #00a0c8;
+    font-size: 30px;
+    text-decoration: none;
+    transition: 150ms ease-in-out;
+}
+.l2::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 50%;
+    height: 2px;
+    width: 0%;
+    
+    margin-left: auto;
+    background-color:#00a0c8;
+    transition: width 100ms ease-in;
+    z-index: -1;
+
+}
+.l2::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 50%;
+    background-color:#fab400;
+    height: 2px;
+    width: 0%;
+    transition: width 100ms ease-in;
+    z-index: -1;
+
+}
+.l2:hover::after{
+    z-index: 0;
+    width: 50%;
+}
+.l2 span{
+    color: #fab400;
+}
+.l2:hover
+{
+    font-size: 40px;
+}
+.l2:hover::before
+{
+    z-index: 0;
+    width: 50%;
+}
+
+.l3
+{
+    position: relative;
+    color: #fab400;
+    font-size: 30px;
+    text-decoration: none;
+    transition: 100ms linear ;
+}
+.l3::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #fab400;
+    transform: scaleX(0);
+    transition: 150ms ease-in-out;
+}
+.l3:hover{
+    font-size: 40px;
+}
+.l3:focus{
+    font-size: 40px;
+}
+.l3:hover::before
+{
+    transform: scaleX(1);
+}
+.l3:focus::before
+{
+    transform: scaleX(1);
+}
+.s1
+{
+    border: 2px aquamarine solid;
+    border-radius: 15px;
+}
+li{
+    position: relative;
+    font-size: 18px;
+}
+.b{
+    color:#fab400;
+    margin-top: 30px;
+    position: relative;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 60px;
+    display: inline;
+    
+}
+.b1{
+    color:#00a0c8;
+    padding-top: 30px;
+    margin-top: 30px;
+    position: relative;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 60px;
+    display: inline;
+    
+}
+
+.button1{
+
+    position: relative;
+    width: 100px;
+    height: 50px;
+    margin: 0;
+    right: 0;
+    bottom: 0;
+    padding: .5em 1em;
+    background-color: lightgreen;
+    outline: none;
+    border-radius: 10px;
+    border:0px;
+    transition: all 0.1s ease;
+}
+.button1:active{
+    transform: scale(0.9);
+}
+
+.button1::before
+{
+    z-index: -1;
+    content: '';
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom: 0;
+    border: 4px solid lightgreen;
+    border-radius: 10px;
+    transition: top,left,right,bottom, 150ms ease-in-out ;
+}
+.button1:hover::before{
+    top:-8px;
+    left: -8px;
+    right: -8px;
+    bottom: -8px;
+}
+.t1{
+    position: relative;
+}
+footer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 80px; /* fixed footer height */
+  
+}
+
+footer hr{
+   width: 80%;
+  border: none;
+  margin: 10px 0;
+
+}
+.as{
+    font-size: 40px;
+    color:aquamarine;
+    font-family: 'Comic Sans MS';
+}
+h1{
+    position: relative;
+}
+td{
+    align-items: center;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    
+    justify-content: space-between;
+   
+
+}
+.slika
+{
+    display: flex;
+    flex: 1;
+}
+
+.tekst{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    gap: 20px;
+
+}
+.tekst1{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    gap: 20px;
+
+}
+.download1{
+    font-family: 'Comic Sans MS';
+    color:#fab400;
+    padding: 0;
+}
+.download1 span{
+    font-family: 'Comic Sans MS';
+    color:#00a0c8;
+    padding: 0;
+}
+.lista li{
+    font-family: 'Comfortaa';
+    font-size: 18px;
+    color: #fab400;
+}
+.lista{
+    margin: 0;
+}
+
+@keyframes animacija{
+    0%{
+        transform: scale(0%);
+        opacity: 0%;
+    }
+    100%{
+        transform: scale(100%);
+        opacity: 100%;
+    }
+}
+
+.pismo p{
+    font-family: 'Comfortaa';
+    font-size: 30px;
+    
+
+}
+
+.pismo{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    width: 650px;
+    height: 250px;
+    background-color: burlywood;
+    border-radius: 10px;
+    padding:15px;
+}
+.pismo.active{
+    display: block;
+    animation: 1s ease-out 0s 1 animacija;
+
+}
